@@ -1,0 +1,8 @@
+date,file,model,chars,seconds,tokens
+2026-12-01 22:14,sample.txt,731,70.7,2254
+2026-12-01 22:33,lecture1.txt,230993,48.9,196800
+2026-12-01 22:39,lecture2.txt,235415,62.0,202994
+2026-12-01 23:14,lecture1.pdf,gemini-3.5-flash,14672,85.7,7916
+2026-12-01 23:15,lecture2.pdf,hf.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF:Q4_K_M,17349,66.4,5581
+2026-12-01 23:25,lecture2.pdf,gemini-3.5-flash-lite,17349,3.1,7321
+2026-12-01 23:45,lecture3.pdf,gemini-3.5-flash,15381,159.2,8689
